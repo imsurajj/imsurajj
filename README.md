@@ -4,6 +4,7 @@
 
 ## Hi, I'm Suraj 👋
 I'm a self-driven builder who learns quickly by shipping real projects—turning ideas into working tools, exploring new technologies as they emerge, and focusing on practical problem-solving over buzzwords. Always curious, adaptable, and comfortable taking things from a rough concept to a live product.
+
 <p align="left">
   <img src="https://img.shields.io/badge/Fast_Learner-161b22?style=flat-square&logoColor=c9d1d9" />
   <img src="https://img.shields.io/badge/Early_Adopter-161b22?style=flat-square&logoColor=c9d1d9" />
@@ -14,6 +15,9 @@ I'm a self-driven builder who learns quickly by shipping real projects—turning
   <img src="https://img.shields.io/badge/CLI_Tools-161b22?style=flat-square" />
   <img src="https://img.shields.io/badge/Local--First_AI-161b22?style=flat-square" />
   <img src="https://img.shields.io/badge/Building_in_Public-161b22?style=flat-square" />
+  <a href="https://github.com/testwithsuraj">
+  <img src="https://img.shields.io/badge/2nd_account-@testwithsuraj-0d1117?style=flat-square&logo=github&logoColor=c9d1d9&labelColor=0d1117&color=1f6feb" height="20" />
+</a>
 </p>
 </p>
 
