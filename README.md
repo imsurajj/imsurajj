@@ -1,151 +1,72 @@
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=iamsurajj&label=Profile%20views&color=0e75b6&style=flat" alt="iamsurajj" /> 
-</p>
-
-<h1 align="left">👋 Hey, I’m Suraj</h1>
-
-<p>
-Builder. Marketer. AI-native thinker.  
-I design, ship, and iterate on <b>AI-powered products</b> that turn ideas into systems.
-</p>
-
-<p>
-Focused on <b>SaaS, AI agents, automation workflows, and distribution-first products</b>.  
-Less theory. More shipping.
-</p>
-
-
-## 🧠 What I Actually Do
-
-<ul>
-  <li>⚡ Build AI-powered SaaS apps (email tools, workflow agents, content systems)</li>
-  <li>🧩 Design systems combining <b>AI + product + growth</b></li>
-  <li>🧪 Rapidly prototype and validate ideas using modern dev + AI tooling</li>
-  <li>📣 Build in public and share learnings through content & communities</li>
-</ul>
-
-
-## 🚧 Currently Building 
-
-<ul>
-  <li>🧠 AI-powered email & workflow automation platform — <a href="https://sendlume.com" target="_blank"><b>Sendlume (Join waitlist)</b></a></li>
-  <li>⚙️ Modular AI agents for business ops & growth</li>
-  <li>📦 Internal tools to speed up SaaS MVP launches</li>
-</ul>
-
-<sub>Shipping in public. Iterating fast.</sub>
-
-
-
-## 🧩 Principles I Build By
-
-<ul>
-  <li>Speed creates clarity</li>
-  <li>Distribution matters as much as code</li>
-  <li>Simple systems beat complex dashboards</li>
-  <li>Ship → learn → iterate</li>
-</ul>
-
-
-## 🧪 Featured Experiments
-
-<ul>
-  <li>AI email assistants with context-aware personalization</li>
-  <li>Workflow marketplaces for repeatable AI agents</li>
-  <li>Content systems for builders & indie founders</li>
-</ul>
-
-
-## 🔗 Find Me Here
-
 <p align="left">
-  <a href="https://iamsuraj.me" target="_blank">
-    <img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/askdigitalsuraj" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:contact@iamsuraj.me">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/codewithsurajj" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=iamsurajj&label=Profile%20views&color=0e75b6&style=flat" alt="iamsurajj" />
 </p>
 
-
-## 🛠️ Tech I Ship With
-
+## Hi, I'm Suraj 👋
+I'm a self-driven builder who learns quickly by shipping real projects—turning ideas into working tools, exploring new technologies as they emerge, and focusing on practical problem-solving over buzzwords. Always curious, adaptable, and comfortable taking things from a rough concept to a live product.
 <p align="left">
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/Clerk-3A0CA3?style=for-the-badge&logo=clerk&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Anthropic-000000?style=for-the-badge&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-
+  <img src="https://img.shields.io/badge/Fast_Learner-161b22?style=flat-square&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/Early_Adopter-161b22?style=flat-square&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/Problem_Solver-161b22?style=flat-square&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/Builder_Mindset-161b22?style=flat-square&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/AI_Workflows-161b22?style=flat-square" />
+  <img src="https://img.shields.io/badge/Open_Source-161b22?style=flat-square" />
+  <img src="https://img.shields.io/badge/CLI_Tools-161b22?style=flat-square" />
+  <img src="https://img.shields.io/badge/Local--First_AI-161b22?style=flat-square" />
+  <img src="https://img.shields.io/badge/Building_in_Public-161b22?style=flat-square" />
+</p>
 </p>
 
+### What I'm Building
+* **[kunji](https://github.com/testwithsuraj/kunji)** — Unified terminal workspace for multiple AI CLIs (Gemini, Claude Code, etc.). *8+ contributors · 700+ downloads*
+* **[Sendlume](https://sendlume.com)** — Conversational AI agent layer to automate workflows with natural language. *(Waitlist open)*
+* **xgents (<img src="https://img.shields.io/badge/x__agent-161b22?style=flat-square&logoColor=c9d1d9" />)** — Local autonomous X/Twitter agent built to test local automation with Playwright, SQLite, and Ollama <img src="https://img.shields.io/badge/qwen2.5:3b-161b22?style=flat-square&logo=ollama&logoColor=c9d1d9" />.
 
-## ⚙️ Builder Toolkit (Used Daily)
+### Other Projects
+**[RepoLease](https://github.com/testwithsuraj/RepoLease)** (GitHub App for temporary repo access) · **CurrenX & FocusList** (Flutter utility apps)<br>
+<sub>and so many project build using ai as well....</sub>
 
+### Tech Stack
+
+| Category | Tools |
+| :--- | :--- |
+| <img src="https://img.shields.io/badge/Languages_%26_Frameworks-1f6feb?style=flat-square" /> | <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Tailwind-161b22?style=flat-square&logo=tailwindcss&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Flutter-161b22?style=flat-square&logo=flutter&logoColor=c9d1d9" /> |
+| <img src="https://img.shields.io/badge/Databases_%26_Cloud-238636?style=flat-square" /> | <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Neon_DB-161b22?style=flat-square&logo=neon&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Drizzle_ORM-161b22?style=flat-square&logo=drizzle&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Google_Cloud-161b22?style=flat-square&logo=googlecloud&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=c9d1d9" /> |
+| <img src="https://img.shields.io/badge/AI_%26_Models-8957e5?style=flat-square" /> | <img src="https://img.shields.io/badge/Ollama-161b22?style=flat-square&logo=ollama&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/OpenAI-161b22?style=flat-square&logo=openai&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Anthropic-161b22?style=flat-square&logo=anthropic&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Gemini_API-161b22?style=flat-square&logo=googlegemini&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/OpenRouter-161b22?style=flat-square&logo=openrouter&logoColor=c9d1d9" /> |
+| <img src="https://img.shields.io/badge/AI_Coding_Tools-d29922?style=flat-square" /> | <img src="https://img.shields.io/badge/Claude_Code-161b22?style=flat-square&logo=anthropic&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Gemini_CLI-161b22?style=flat-square&logo=googlegemini&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Antigravity-161b22?style=flat-square&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Windsurf-161b22?style=flat-square&logo=windsurf&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Cursor-161b22?style=flat-square&logo=cursor&logoColor=c9d1d9" /> <img src="https://img.shields.io/badge/Devin-161b22?style=flat-square&logoColor=c9d1d9" /> |
+
+### Builder Toolkit
 <p align="left">
-
-<!-- Editors & IDEs -->
-<a href="https://code.visualstudio.com/" target="_blank">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-</a>
-<a href="https://cursor.sh/" target="_blank">
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
-</a>
-
-<!-- UI / Design -->
-<a href="https://www.framer.com/" target="_blank">
-  <img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
-</a>
-<a href="https://v0.dev/" target="_blank">
-  <img src="https://img.shields.io/badge/v0.dev-FF0080?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://lovable.dev/" target="_blank">
-  <img src="https://img.shields.io/badge/Lovable-FF4D4D?style=for-the-badge&logo=heart&logoColor=white" />
-</a>
-
-<!-- Collaboration & Version Control -->
-<a href="https://github.com/" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://git-scm.com/" target="_blank">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</a>
-
-<!-- Project & Docs -->
-<a href="https://www.notion.so/" target="_blank">
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
-</a>
-
-<!-- Infra & DevOps -->
-<a href="https://render.com/" target="_blank">
-  <img src="https://img.shields.io/badge/Render-0466C8?style=for-the-badge&logo=render&logoColor=white" />
-</a>
-
+  <img src="https://img.shields.io/badge/Claude_Code-161b22?style=flat-square&logo=anthropic&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/Gemini_CLI-161b22?style=flat-square&logo=googlegemini&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/Antigravity-161b22?style=flat-square&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/Ollama-161b22?style=flat-square&logo=ollama&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/Muse_(testing)-161b22?style=flat-square&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/Cursor-161b22?style=flat-square&logo=cursor&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/VS_Code-161b22?style=flat-square&logo=visualstudiocode&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=c9d1d9" />
+  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9" />
 </p>
 
+### GitHub Stats
 
-
-## 📊 GitHub at a Glance
-
-<div align='center'>
-  <img width='49%' height='195px' src='https://github-readme-stats.vercel.app/api?username=imsurajj&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117' />
-  <img width='49%' height='195px' src='https://github-readme-streak-stats.herokuapp.com/?user=imsurajj&theme=radical&hide_border=true&background=0D1117' />
-</div>
-
+<br>
 
 <p align="center">
-<sub>Open to collabs, early users, and interesting conversations.</sub>
+  <a href="https://github.com/imsurajj">
+    <img width="48%" src="https://streak-stats.demolab.com?user=imsurajj&theme=dark&hide_border=false&border=1f6feb&stroke=1f6feb&sideNums=58a6ff&sideLabels=c9d1d9&dates=8b949e&hide_current_streak=true&background=00000000" alt="imsurajj GitHub Stats" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/testwithsuraj">
+    <img width="48%" src="https://streak-stats.demolab.com?user=testwithsuraj&theme=dark&hide_border=false&border=238636&stroke=238636&sideNums=3fb950&sideLabels=c9d1d9&dates=8b949e&hide_current_streak=true&background=00000000" alt="testwithsuraj GitHub Stats" />
+  </a>
 </p>
+
+<p align="center">
+  <sub><b>Main Account:</b> <code>imsurajj</code> &nbsp;·&nbsp; <b>Second Account:</b> <code>testwithsuraj</code> (Started Oct 2026)</sub>
+</p>
+
+### Links
+[Website](https://iamsuraj.me) · [Blog(Started Recently)](https://blog.iamsuraj.me) · [LinkedIn](https://linkedin.com/in/askdigitalsuraj) · [X](https://twitter.com/codewithsurajj) · [Email](mailto:iamsurajbro946@gmail.com) · [GitHub Sponsors](https://github.com/sponsors/imsurajj)
+
+<sub>Open to collabs, early users, and interesting conversations.</sub>
